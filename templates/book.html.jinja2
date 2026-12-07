@@ -1,0 +1,32 @@
+{% extends "layout.html.jinja2" %}
+{% block title %}Book {{ book.ielts_book_number }} · IELTS Speaking Practice{% endblock title %}
+{% block content %}
+    <h1>Book {{ book.ielts_book_number }}</h1>
+    <p class="muted">Click a test to start it.</p>
+
+    <div class="cards">
+        {% for t in book.data %}
+            {% include "components/test_card.html.jinja2" %}
+        {% endfor %}
+    </div>
+
+    {% include "components/start_test_dialog.html.jinja2" %}
+
+    <script>
+        // Clicking a test card opens the popup for that test.
+        const dialog = document.getElementById("start-dialog");
+        const title = document.getElementById("start-dialog-title");
+        const startLink = document.getElementById("start-dialog-start");
+
+        document.querySelectorAll(".card").forEach((card) => {
+            card.addEventListener("click", () => {
+                const test = card.dataset.test;
+                title.textContent = "Book {{ book.ielts_book_number }} · Test " + test;
+                startLink.href = "/books/{{ book.ielts_book_number }}/tests/" + test;
+                dialog.showModal();   // Esc also closes it
+            });
+        });
+
+        document.getElementById("start-dialog-cancel").addEventListener("click", () => dialog.close());
+    </script>
+{% endblock content %}

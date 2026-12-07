@@ -1,0 +1,18 @@
+{# One test in a book. Expects `t` (a test from the JSON).
+It's a <button> so it works with the keyboard too; data-test tells the popup which test. #}
+    <button type="button" class="card" data-test="{{ t.test_number }}">
+        <h3>Test {{ t.test_number }}</h3>
+        <p class="cue">“{{ t.questions.part2.cue_card }}”</p>
+        <p class="muted">
+            <strong>Part 1:</strong>
+            {{ t.questions.part1 | map(attribute="topic") | join(", ") }}
+        </p>
+        <p class="muted">
+            <strong>Part 2:</strong>
+            {{ t.questions.part2.cue_card }}
+        </p>
+        <p class="muted">
+            <strong>Part 3:</strong>
+            {{ t.questions.part3 | map(attribute="theme") | join(", ") }}
+        </p>
+    </button>

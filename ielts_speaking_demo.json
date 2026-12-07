@@ -1,0 +1,2182 @@
+[
+  {
+    "ielts_book_number": 11,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Hometown",
+              "questions": [
+                "Where is your hometown?",
+                "What do you like most about it?",
+                "Has your hometown changed much in recent years?"
+              ]
+            },
+            {
+              "topic": "Reading",
+              "questions": [
+                "Do you enjoy reading?",
+                "What kinds of things do you usually read?",
+                "Did you read more as a child than you do now?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Neighbours",
+            "cue_card": "Describe a neighbour who has helped you.",
+            "you_should_say": [
+              "who this person is",
+              "how long you have known them",
+              "what they did to help you"
+            ],
+            "final_prompt": "and explain how you felt about their help.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Community life",
+              "questions": [
+                "Do people in cities know their neighbours as well as people in villages?",
+                "What can local communities do to bring people together?",
+                "Why do some people prefer to live alone?"
+              ]
+            },
+            {
+              "theme": "Helping others",
+              "questions": [
+                "Should children be taught to help others? Why?",
+                "Why do some people volunteer their time for free?",
+                "Do you think people are less helpful today than in the past?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Work or studies",
+              "questions": [
+                "Do you work or are you a student?",
+                "What do you enjoy about it?",
+                "What would you like to change about it?"
+              ]
+            },
+            {
+              "topic": "Weather",
+              "questions": [
+                "What kind of weather do you like?",
+                "Does the weather affect your mood?",
+                "What's the weather usually like where you live?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Journeys",
+            "cue_card": "Describe a journey that took longer than expected.",
+            "you_should_say": [
+              "where you were going",
+              "why it took longer",
+              "what you did during the delay"
+            ],
+            "final_prompt": "and explain how you felt about the journey.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Transport",
+              "questions": [
+                "What are the most popular ways to travel in your country?",
+                "How could public transport be improved in big cities?",
+                "Will people travel more or less in the future?"
+              ]
+            },
+            {
+              "theme": "Planning",
+              "questions": [
+                "Why do some people always arrive late?",
+                "Is it important to plan a journey carefully?",
+                "How has technology changed the way people plan trips?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Music",
+              "questions": [
+                "What kind of music do you like?",
+                "Do you ever listen to music while working?",
+                "Have you ever learned to play an instrument?"
+              ]
+            },
+            {
+              "topic": "Mornings",
+              "questions": [
+                "Are you a morning person?",
+                "What do you usually do in the morning?",
+                "Is your morning routine different at weekends?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Skills",
+            "cue_card": "Describe a skill you learned when you were a teenager.",
+            "you_should_say": [
+              "what the skill was",
+              "who taught you",
+              "how long it took to learn"
+            ],
+            "final_prompt": "and explain how useful this skill has been for you.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Practical skills",
+              "questions": [
+                "What practical skills should every adult have?",
+                "Are practical skills more important than academic knowledge?",
+                "Why do some people find it hard to learn new skills as they get older?"
+              ]
+            },
+            {
+              "theme": "Learning methods",
+              "questions": [
+                "Is it better to learn from a teacher or from videos online?",
+                "How do children learn differently from adults?",
+                "Should schools teach more life skills?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Food",
+              "questions": [
+                "What's your favourite food?",
+                "Do you prefer eating at home or eating out?",
+                "Is there any food you disliked as a child but like now?"
+              ]
+            },
+            {
+              "topic": "Shopping",
+              "questions": [
+                "Do you enjoy shopping?",
+                "Do you prefer shopping online or in stores?",
+                "What was the last thing you bought?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Restaurants",
+            "cue_card": "Describe a restaurant you enjoyed going to.",
+            "you_should_say": [
+              "where it was",
+              "who you went with",
+              "what you ate"
+            ],
+            "final_prompt": "and explain why you enjoyed it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Eating habits",
+              "questions": [
+                "How have eating habits changed in your country?",
+                "Why is fast food so popular?",
+                "Should the government encourage healthy eating?"
+              ]
+            },
+            {
+              "theme": "Food and culture",
+              "questions": [
+                "Why do people from different countries eat different foods?",
+                "Is traditional cooking disappearing?",
+                "What role does food play in celebrations?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 12,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Sport",
+              "questions": [
+                "Do you play any sports?",
+                "What sports are popular in your country?",
+                "Did you do much sport at school?"
+              ]
+            },
+            {
+              "topic": "Friends",
+              "questions": [
+                "Do you prefer to have a few close friends or many friends?",
+                "How often do you meet your friends?",
+                "What do you usually do together?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Sports events",
+            "cue_card": "Describe a sports event you watched.",
+            "you_should_say": [
+              "what the event was",
+              "where you watched it",
+              "who you watched it with"
+            ],
+            "final_prompt": "and explain why you remember it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Professional sport",
+              "questions": [
+                "Are professional athletes paid too much?",
+                "Why do people enjoy watching sport?",
+                "How do major sporting events affect a country?"
+              ]
+            },
+            {
+              "theme": "Sport and health",
+              "questions": [
+                "Why don't some people do enough exercise?",
+                "Should sport be compulsory at school?",
+                "What can workplaces do to keep employees active?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Photography",
+              "questions": [
+                "Do you like taking photos?",
+                "What do you usually take photos of?",
+                "Do you prefer printed photos or digital ones?"
+              ]
+            },
+            {
+              "topic": "Your home",
+              "questions": [
+                "Do you live in a house or an apartment?",
+                "Which room do you spend the most time in?",
+                "What would you change about your home?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Photos",
+            "cue_card": "Describe a photo that you are proud of.",
+            "you_should_say": [
+              "when and where you took it",
+              "what it shows",
+              "what you did with it"
+            ],
+            "final_prompt": "and explain why you are proud of it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Photography today",
+              "questions": [
+                "Why do people share so many photos online?",
+                "Has smartphone photography made professional photographers less important?",
+                "Should there be limits on taking photos in public places?"
+              ]
+            },
+            {
+              "theme": "Memories",
+              "questions": [
+                "Why do people like to keep records of their past?",
+                "Are memories more important than possessions?",
+                "How do families keep their history alive?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Clothes",
+              "questions": [
+                "What kind of clothes do you usually wear?",
+                "Do you wear different clothes at weekends?",
+                "Do you care about fashion?"
+              ]
+            },
+            {
+              "topic": "Holidays",
+              "questions": [
+                "What did you do on your last holiday?",
+                "Do you prefer relaxing or active holidays?",
+                "Where would you like to go on your next holiday?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Gifts",
+            "cue_card": "Describe a gift you gave to someone.",
+            "you_should_say": [
+              "what the gift was",
+              "who you gave it to",
+              "why you chose it"
+            ],
+            "final_prompt": "and explain how the person reacted.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Gift giving",
+              "questions": [
+                "On what occasions do people give gifts in your country?",
+                "Is it better to give money or a present?",
+                "Why do some people spend too much on gifts?"
+              ]
+            },
+            {
+              "theme": "Consumerism",
+              "questions": [
+                "Why do people buy things they do not need?",
+                "How does advertising influence young people?",
+                "Is it possible to be happy without owning many things?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Technology",
+              "questions": [
+                "How often do you use a computer?",
+                "What do you use your phone for most?",
+                "Could you live without the internet for a week?"
+              ]
+            },
+            {
+              "topic": "Plants",
+              "questions": [
+                "Do you have any plants at home?",
+                "Did you grow plants as a child?",
+                "Are flowers important in your culture?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Apps",
+            "cue_card": "Describe an app that you find very useful.",
+            "you_should_say": [
+              "what the app is",
+              "how you found out about it",
+              "what you use it for"
+            ],
+            "final_prompt": "and explain why you find it useful.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Technology in daily life",
+              "questions": [
+                "How has technology changed communication between family members?",
+                "Do older people find it hard to use new technology?",
+                "Is it a problem that children spend so much time on screens?"
+              ]
+            },
+            {
+              "theme": "The internet and society",
+              "questions": [
+                "What are the dangers of relying too much on the internet?",
+                "Should online information be checked or controlled?",
+                "Will technology replace face-to-face shopping completely?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 13,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Television",
+              "questions": [
+                "How often do you watch TV?",
+                "What kinds of programmes do you like?",
+                "Do you think TV is less popular than it used to be?"
+              ]
+            },
+            {
+              "topic": "Birthdays",
+              "questions": [
+                "How do you usually celebrate your birthday?",
+                "Which birthday do you remember best?",
+                "Are birthdays important in your country?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Films",
+            "cue_card": "Describe a film that made a strong impression on you.",
+            "you_should_say": [
+              "what the film was about",
+              "when you watched it",
+              "who you watched it with"
+            ],
+            "final_prompt": "and explain why it made such an impression.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Cinema",
+              "questions": [
+                "Why do people still go to the cinema?",
+                "Should governments support their national film industry?",
+                "Do films reflect real life?"
+              ]
+            },
+            {
+              "theme": "Entertainment",
+              "questions": [
+                "Do violent films influence young people's behaviour?",
+                "Why are celebrities so influential?",
+                "How will entertainment change in the future?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Swimming",
+              "questions": [
+                "Can you swim?",
+                "Where do people go swimming in your area?",
+                "Should every child learn to swim?"
+              ]
+            },
+            {
+              "topic": "Handwriting",
+              "questions": [
+                "Do you write by hand much these days?",
+                "Is your handwriting easy to read?",
+                "Will handwriting still be important in the future?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Places near water",
+            "cue_card": "Describe a beach, lake or river you enjoyed visiting.",
+            "you_should_say": [
+              "where it is",
+              "when you went there",
+              "what you did there"
+            ],
+            "final_prompt": "and explain why you enjoyed it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Water",
+              "questions": [
+                "Why is it important to save water?",
+                "Who should be responsible for keeping rivers clean?",
+                "How might climate change affect water supplies?"
+              ]
+            },
+            {
+              "theme": "Nature tourism",
+              "questions": [
+                "Why do people like holidays near water?",
+                "Can tourism damage natural places?",
+                "Should some natural areas be closed to visitors?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Art",
+              "questions": [
+                "Did you enjoy art lessons at school?",
+                "Do you ever visit art galleries?",
+                "What kind of art do you like?"
+              ]
+            },
+            {
+              "topic": "Colours",
+              "questions": [
+                "What's your favourite colour?",
+                "Are there colours you would never wear?",
+                "Do colours affect how you feel?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Art",
+            "cue_card": "Describe a piece of art that you like.",
+            "you_should_say": [
+              "what it is",
+              "where you saw it",
+              "what it looks like"
+            ],
+            "final_prompt": "and explain why you like it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Art education",
+              "questions": [
+                "Should art be a compulsory school subject?",
+                "Can anyone learn to be an artist?",
+                "Why do some parents discourage children from studying art?"
+              ]
+            },
+            {
+              "theme": "Public art",
+              "questions": [
+                "Should cities spend money on public sculptures?",
+                "Is street art a form of art or vandalism?",
+                "Why do museums often offer free entry?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Being organised",
+              "questions": [
+                "Are you an organised person?",
+                "Do you make lists of things to do?",
+                "Have you ever lost something important?"
+              ]
+            },
+            {
+              "topic": "Social media",
+              "questions": [
+                "Which social media do you use?",
+                "How much time do you spend on social media each day?",
+                "Do you post much about your own life?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Busy times",
+            "cue_card": "Describe a time when you were very busy.",
+            "you_should_say": [
+              "when it was",
+              "what you had to do",
+              "how you managed your time"
+            ],
+            "final_prompt": "and explain how you felt during that period.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Work-life balance",
+              "questions": [
+                "Why do people today seem busier than before?",
+                "Should employers limit working hours?",
+                "How can people balance work and family life?"
+              ]
+            },
+            {
+              "theme": "Stress",
+              "questions": [
+                "What causes stress among students?",
+                "Is some stress good for people?",
+                "How can schools help students deal with pressure?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 14,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Cycling",
+              "questions": [
+                "Do you know how to ride a bicycle?",
+                "Is cycling popular where you live?",
+                "Would cycling to work be a good idea in your city?"
+              ]
+            },
+            {
+              "topic": "Names",
+              "questions": [
+                "Does your name have a special meaning?",
+                "Who chose your name?",
+                "Are there popular names in your country at the moment?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Decisions",
+            "cue_card": "Describe an important decision you made.",
+            "you_should_say": [
+              "what the decision was",
+              "when you made it",
+              "who helped you decide"
+            ],
+            "final_prompt": "and explain why it was important.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Decision making",
+              "questions": [
+                "What decisions do teenagers have to make?",
+                "Should parents make decisions for their children?",
+                "Why do some people find it difficult to make decisions?"
+              ]
+            },
+            {
+              "theme": "Advice",
+              "questions": [
+                "Who do people usually ask for advice?",
+                "Is advice from professionals better than advice from friends?",
+                "Is it a good idea to look for advice online?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Languages",
+              "questions": [
+                "How many languages can you speak?",
+                "Which language would you like to learn next?",
+                "How did you learn English?"
+              ]
+            },
+            {
+              "topic": "Noise",
+              "questions": [
+                "Is your home quiet or noisy?",
+                "What noises do you find annoying?",
+                "Do you prefer studying in silence?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Travel",
+            "cue_card": "Describe a country you would like to visit in the future.",
+            "you_should_say": [
+              "which country it is",
+              "how you know about it",
+              "what you would do there"
+            ],
+            "final_prompt": "and explain why you want to visit it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Learning languages",
+              "questions": [
+                "Why is English so widely spoken?",
+                "At what age should children start learning a foreign language?",
+                "Will translation apps make language learning unnecessary?"
+              ]
+            },
+            {
+              "theme": "Culture",
+              "questions": [
+                "What can people learn from visiting other countries?",
+                "Is globalisation making cultures more similar?",
+                "Why do some people prefer not to travel abroad?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Cooking",
+              "questions": [
+                "Do you like cooking?",
+                "Who does most of the cooking in your family?",
+                "What dish can you cook best?"
+              ]
+            },
+            {
+              "topic": "Sleep",
+              "questions": [
+                "How many hours do you usually sleep?",
+                "Do you ever take naps during the day?",
+                "What do you do if you can't sleep?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Celebrations",
+            "cue_card": "Describe a family celebration you remember well.",
+            "you_should_say": [
+              "what the occasion was",
+              "where it took place",
+              "who was there"
+            ],
+            "final_prompt": "and explain why you remember it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Family",
+              "questions": [
+                "How have families changed in your country?",
+                "Should elderly parents live with their adult children?",
+                "What role do grandparents play in raising children?"
+              ]
+            },
+            {
+              "theme": "Traditions",
+              "questions": [
+                "Why are traditional festivals important?",
+                "Are young people less interested in traditions?",
+                "How can traditions be kept alive?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Pets",
+              "questions": [
+                "Have you ever had a pet?",
+                "Which animals are popular as pets in your country?",
+                "Would you like to have a pet in the future?"
+              ]
+            },
+            {
+              "topic": "Snacks",
+              "questions": [
+                "Do you often eat snacks?",
+                "What snacks were popular when you were a child?",
+                "Do you think snacks are unhealthy?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Wild animals",
+            "cue_card": "Describe a wild animal you find interesting.",
+            "you_should_say": [
+              "what the animal is",
+              "where it lives",
+              "how you learned about it"
+            ],
+            "final_prompt": "and explain why you find it interesting.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Animals and people",
+              "questions": [
+                "Should animals be kept in zoos?",
+                "Why do people keep pets?",
+                "Is it acceptable to use animals for medical research?"
+              ]
+            },
+            {
+              "theme": "Conservation",
+              "questions": [
+                "Why are some animals becoming endangered?",
+                "Who should pay to protect wildlife?",
+                "Can ordinary people do anything to protect animals?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 15,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Parks",
+              "questions": [
+                "Are there any parks near where you live?",
+                "How often do you go to parks?",
+                "What do people usually do in parks in your city?"
+              ]
+            },
+            {
+              "topic": "Messages",
+              "questions": [
+                "Do you prefer texting or calling?",
+                "How many messages do you send a day?",
+                "Do you ever write emails for work or study?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Relaxing places",
+            "cue_card": "Describe an outdoor place where you like to relax.",
+            "you_should_say": [
+              "where it is",
+              "how often you go there",
+              "what you do there"
+            ],
+            "final_prompt": "and explain why it helps you relax.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Green spaces",
+              "questions": [
+                "Why are green spaces important in cities?",
+                "Should new housing developments include parks?",
+                "Do people in cities spend less time outdoors than before?"
+              ]
+            },
+            {
+              "theme": "Leisure",
+              "questions": [
+                "How do people in your country spend their free time?",
+                "Do young and old people enjoy different leisure activities?",
+                "Is it important to have hobbies?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Games",
+              "questions": [
+                "Do you like playing games?",
+                "Do you prefer board games or video games?",
+                "Did you play many games as a child?"
+              ]
+            },
+            {
+              "topic": "Daily routine",
+              "questions": [
+                "What is the busiest part of your day?",
+                "Has your routine changed in the last few years?",
+                "Do you like having a fixed routine?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Childhood games",
+            "cue_card": "Describe a game you enjoyed playing as a child.",
+            "you_should_say": [
+              "what the game was",
+              "who you played it with",
+              "how you played it"
+            ],
+            "final_prompt": "and explain why you enjoyed it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Children's play",
+              "questions": [
+                "How are children's games today different from the past?",
+                "Is playing important for children's development?",
+                "Should parents limit time spent on video games?"
+              ]
+            },
+            {
+              "theme": "Competition",
+              "questions": [
+                "Is competition good for children?",
+                "Why do some people enjoy competing?",
+                "Should schools give prizes to the best students?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Science",
+              "questions": [
+                "Did you like science at school?",
+                "Which science subject interests you most?",
+                "Do you watch science programmes?"
+              ]
+            },
+            {
+              "topic": "Taking breaks",
+              "questions": [
+                "How often do you take breaks when studying or working?",
+                "What do you usually do during a break?",
+                "Do you think long holidays are better than short breaks?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Learning",
+            "cue_card": "Describe something interesting you learned recently.",
+            "you_should_say": [
+              "what it was",
+              "how you learned it",
+              "why you wanted to learn it"
+            ],
+            "final_prompt": "and explain why you found it interesting.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Science education",
+              "questions": [
+                "How can science be made more interesting for young people?",
+                "Should girls be encouraged to study science and engineering?",
+                "Is it useful for everyone to understand basic science?"
+              ]
+            },
+            {
+              "theme": "Scientific progress",
+              "questions": [
+                "What scientific development has had the biggest impact on daily life?",
+                "Should governments fund space exploration?",
+                "Are there any risks in scientific progress?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Countryside",
+              "questions": [
+                "Have you ever lived in the countryside?",
+                "What do people do in the countryside in your country?",
+                "Would you like to live in the countryside in the future?"
+              ]
+            },
+            {
+              "topic": "Concentration",
+              "questions": [
+                "When do you find it hard to concentrate?",
+                "What helps you concentrate?",
+                "Do phones make it harder to concentrate?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Countryside places",
+            "cue_card": "Describe a place in the countryside you have visited.",
+            "you_should_say": [
+              "where it is",
+              "when you went there",
+              "what you did"
+            ],
+            "final_prompt": "and explain how you felt about the place.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Rural and urban life",
+              "questions": [
+                "Why do many young people move from villages to cities?",
+                "What are the advantages of growing up in the countryside?",
+                "How can governments improve life in rural areas?"
+              ]
+            },
+            {
+              "theme": "Farming",
+              "questions": [
+                "Is farming still an important job in your country?",
+                "Should people buy locally grown food?",
+                "How has technology changed farming?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 16,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Collecting",
+              "questions": [
+                "Do you collect anything?",
+                "What did people collect when you were a child?",
+                "Why do you think people like collecting things?"
+              ]
+            },
+            {
+              "topic": "Patience",
+              "questions": [
+                "Are you a patient person?",
+                "In what situations do you lose patience?",
+                "Has your patience changed as you've got older?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "People at work",
+            "cue_card": "Describe a person you know who is very good at their job.",
+            "you_should_say": [
+              "who the person is",
+              "what job they do",
+              "how you know them"
+            ],
+            "final_prompt": "and explain why you think they are good at it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Careers",
+              "questions": [
+                "What jobs are most respected in your country?",
+                "Is job satisfaction more important than salary?",
+                "Should young people choose a career early?"
+              ]
+            },
+            {
+              "theme": "The workplace",
+              "questions": [
+                "What makes a good manager?",
+                "Is working from home better than working in an office?",
+                "How will automation affect jobs?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Driving",
+              "questions": [
+                "Can you drive?",
+                "Is it common to own a car where you live?",
+                "Would you prefer a car or a motorbike?"
+              ]
+            },
+            {
+              "topic": "Humour",
+              "questions": [
+                "Do you have a good sense of humour?",
+                "What kinds of things make you laugh?",
+                "Do you enjoy watching comedies?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Funny moments",
+            "cue_card": "Describe a time when you laughed a lot with friends.",
+            "you_should_say": [
+              "when it happened",
+              "who you were with",
+              "what was funny"
+            ],
+            "final_prompt": "and explain why it was so memorable.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Humour",
+              "questions": [
+                "Do people from different cultures find different things funny?",
+                "Is humour useful in the workplace?",
+                "Should teachers use humour in the classroom?"
+              ]
+            },
+            {
+              "theme": "Happiness",
+              "questions": [
+                "What makes people happy?",
+                "Are people today happier than in the past?",
+                "Can money buy happiness?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "The night sky",
+              "questions": [
+                "Do you like looking at the stars?",
+                "Can you see the stars clearly where you live?",
+                "Did you learn about stars at school?"
+              ]
+            },
+            {
+              "topic": "Bags",
+              "questions": [
+                "What kind of bag do you usually carry?",
+                "What do you keep in your bag?",
+                "Have you ever lost a bag?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Buildings",
+            "cue_card": "Describe a building you find interesting.",
+            "you_should_say": [
+              "where it is",
+              "what it looks like",
+              "what it is used for"
+            ],
+            "final_prompt": "and explain why you find it interesting.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Architecture",
+              "questions": [
+                "Should old buildings be preserved or replaced?",
+                "What makes a city attractive?",
+                "Should architects consider the environment when designing buildings?"
+              ]
+            },
+            {
+              "theme": "Housing",
+              "questions": [
+                "Why is housing expensive in big cities?",
+                "Do people prefer renting or buying in your country?",
+                "What will homes look like in the future?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Sweet food",
+              "questions": [
+                "Do you like sweet food?",
+                "Did you eat many sweets as a child?",
+                "Are sweets given as gifts in your country?"
+              ]
+            },
+            {
+              "topic": "Maps",
+              "questions": [
+                "Do you use paper maps or phone maps?",
+                "Are you good at reading maps?",
+                "When did you last use a map?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Getting lost",
+            "cue_card": "Describe a time when you got lost.",
+            "you_should_say": [
+              "where you were",
+              "how you got lost",
+              "what you did"
+            ],
+            "final_prompt": "and explain how you felt.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Navigation",
+              "questions": [
+                "Do people today have a worse sense of direction?",
+                "Why do some people prefer to travel with a guide?",
+                "Should children learn to read maps at school?"
+              ]
+            },
+            {
+              "theme": "Dependence on technology",
+              "questions": [
+                "Are people too dependent on their phones?",
+                "What would happen if the internet stopped working for a day?",
+                "Should there be phone-free zones in public places?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 17,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Walking",
+              "questions": [
+                "Do you walk much every day?",
+                "Where do you like to go for walks?",
+                "Is your city good for walking?"
+              ]
+            },
+            {
+              "topic": "Libraries",
+              "questions": [
+                "Do you often go to libraries?",
+                "What did you use the library for as a child?",
+                "Are libraries popular in your country?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Books",
+            "cue_card": "Describe a book you read recently.",
+            "you_should_say": [
+              "what the book was",
+              "what it was about",
+              "why you chose to read it"
+            ],
+            "final_prompt": "and explain whether you would recommend it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Reading habits",
+              "questions": [
+                "Do children read less now than in the past?",
+                "Are e-books better than printed books?",
+                "How can parents encourage children to read?"
+              ]
+            },
+            {
+              "theme": "Libraries today",
+              "questions": [
+                "Do we still need public libraries?",
+                "How should libraries change in the digital age?",
+                "Should libraries be free for everyone?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Weekends",
+              "questions": [
+                "What do you usually do at weekends?",
+                "Do you prefer busy or relaxing weekends?",
+                "What did you do last weekend?"
+              ]
+            },
+            {
+              "topic": "Singing",
+              "questions": [
+                "Do you like singing?",
+                "Did you sing at school?",
+                "Do people in your country sing at celebrations?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Performances",
+            "cue_card": "Describe a live performance you enjoyed.",
+            "you_should_say": [
+              "what kind of performance it was",
+              "where you saw it",
+              "who performed"
+            ],
+            "final_prompt": "and explain why you enjoyed it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Live entertainment",
+              "questions": [
+                "Why do people pay to see live performances?",
+                "Is live music more enjoyable than recorded music?",
+                "How has the internet affected performers?"
+              ]
+            },
+            {
+              "theme": "Arts funding",
+              "questions": [
+                "Should the government fund theatres and concert halls?",
+                "Are traditional performing arts in danger?",
+                "Should children learn a musical instrument at school?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Trees",
+              "questions": [
+                "Are there many trees where you live?",
+                "Have you ever planted a tree?",
+                "Do you think trees are important in cities?"
+              ]
+            },
+            {
+              "topic": "Housework",
+              "questions": [
+                "Do you help with housework at home?",
+                "Which household chore do you dislike most?",
+                "Should children do housework?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "People you admire",
+            "cue_card": "Describe an older person you admire.",
+            "you_should_say": [
+              "who the person is",
+              "how you know them",
+              "what they have achieved"
+            ],
+            "final_prompt": "and explain why you admire them.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Older people",
+              "questions": [
+                "What can young people learn from older people?",
+                "How are older people treated in your country?",
+                "Should people be encouraged to work after retirement age?"
+              ]
+            },
+            {
+              "theme": "Role models",
+              "questions": [
+                "Who are the role models for young people today?",
+                "Do famous people have a responsibility to behave well?",
+                "Can parents be good role models?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Saving money",
+              "questions": [
+                "Do you find it easy to save money?",
+                "What do you spend most of your money on?",
+                "Did you get pocket money as a child?"
+              ]
+            },
+            {
+              "topic": "Online videos",
+              "questions": [
+                "What kinds of videos do you watch online?",
+                "Have you ever made a video yourself?",
+                "Do you learn anything from online videos?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Purchases",
+            "cue_card": "Describe something expensive you bought that you were happy with.",
+            "you_should_say": [
+              "what it was",
+              "when you bought it",
+              "why you bought it"
+            ],
+            "final_prompt": "and explain why you were happy with it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Managing money",
+              "questions": [
+                "Should children learn about money at school?",
+                "Why do some people get into debt?",
+                "Is it better to save or spend money when you are young?"
+              ]
+            },
+            {
+              "theme": "Spending habits",
+              "questions": [
+                "Do people buy too many things nowadays?",
+                "Is it better to buy cheap products or quality products?",
+                "How has online shopping changed spending habits?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 18,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Crowded places",
+              "questions": [
+                "Do you mind being in crowded places?",
+                "Where are the most crowded places in your city?",
+                "How do you feel in a crowd?"
+              ]
+            },
+            {
+              "topic": "Smiling",
+              "questions": [
+                "Do you smile a lot?",
+                "Do you smile at strangers?",
+                "Are people in your country friendly to strangers?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Cities",
+            "cue_card": "Describe a city you would like to live in.",
+            "you_should_say": [
+              "which city it is",
+              "how you know about it",
+              "what you would do there"
+            ],
+            "final_prompt": "and explain why you would like to live there.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "City life",
+              "questions": [
+                "What are the main problems in big cities?",
+                "Why do people move to cities?",
+                "Is city life suitable for families with children?"
+              ]
+            },
+            {
+              "theme": "Urban planning",
+              "questions": [
+                "How can traffic congestion be reduced?",
+                "Should cars be banned from city centres?",
+                "What facilities should every neighbourhood have?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Robots",
+              "questions": [
+                "Have you ever seen a robot in real life?",
+                "Would you like a robot to help you at home?",
+                "Are you interested in artificial intelligence?"
+              ]
+            },
+            {
+              "topic": "Diaries",
+              "questions": [
+                "Have you ever kept a diary?",
+                "Do you write down your plans?",
+                "Why do people keep diaries?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Technology",
+            "cue_card": "Describe a piece of technology you would like to own.",
+            "you_should_say": [
+              "what it is",
+              "what it can do",
+              "how you learned about it"
+            ],
+            "final_prompt": "and explain why you would like to own it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Artificial intelligence",
+              "questions": [
+                "In what areas could AI be most helpful?",
+                "Should people worry about AI replacing human jobs?",
+                "Should AI be used in schools?"
+              ]
+            },
+            {
+              "theme": "Inventions",
+              "questions": [
+                "What invention has changed the world the most?",
+                "Why are some inventions not successful?",
+                "Are new inventions always good for society?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Coffee and tea",
+              "questions": [
+                "Do you prefer coffee or tea?",
+                "Where do people in your country usually drink tea or coffee?",
+                "Have your drinking habits changed?"
+              ]
+            },
+            {
+              "topic": "Punctuality",
+              "questions": [
+                "Are you usually on time?",
+                "How do you feel when other people are late?",
+                "Is punctuality important in your culture?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Waiting",
+            "cue_card": "Describe a time when you had to wait for something important.",
+            "you_should_say": [
+              "what you were waiting for",
+              "how long you waited",
+              "what you did while waiting"
+            ],
+            "final_prompt": "and explain how you felt when it finally happened.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Patience",
+              "questions": [
+                "Are people less patient than in the past?",
+                "In what situations do people have to wait a long time?",
+                "How can businesses make waiting less annoying?"
+              ]
+            },
+            {
+              "theme": "Time",
+              "questions": [
+                "Why do some people never seem to have enough time?",
+                "Is it better to plan your free time or be spontaneous?",
+                "Does time seem to pass faster as we get older?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Mountains",
+              "questions": [
+                "Are there mountains near where you live?",
+                "Have you ever climbed a mountain?",
+                "Do you prefer mountains or the sea?"
+              ]
+            },
+            {
+              "topic": "Sharing",
+              "questions": [
+                "Did your parents teach you to share as a child?",
+                "What kinds of things do you share with others?",
+                "Are there things you would never share?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Adventures",
+            "cue_card": "Describe an adventurous activity you did.",
+            "you_should_say": [
+              "what it was",
+              "where you did it",
+              "who you did it with"
+            ],
+            "final_prompt": "and explain how you felt afterwards.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Taking risks",
+              "questions": [
+                "Why do some people enjoy taking risks?",
+                "Should parents let children take risks?",
+                "Are young people more willing to take risks than older people?"
+              ]
+            },
+            {
+              "theme": "Adventure tourism",
+              "questions": [
+                "Why is adventure tourism becoming popular?",
+                "Should dangerous sports be more strictly controlled?",
+                "Who should pay if a tourist needs to be rescued?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 19,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Furniture",
+              "questions": [
+                "What's your favourite piece of furniture at home?",
+                "Do you prefer modern or traditional furniture?",
+                "Have you ever bought furniture yourself?"
+              ]
+            },
+            {
+              "topic": "Boredom",
+              "questions": [
+                "When do you feel bored?",
+                "What do you do when you're bored?",
+                "Did you get bored often as a child?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "New experiences",
+            "cue_card": "Describe a time when you tried something new.",
+            "you_should_say": [
+              "what you tried",
+              "when and where you tried it",
+              "why you decided to try it"
+            ],
+            "final_prompt": "and explain how you felt about the experience.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Trying new things",
+              "questions": [
+                "Why are some people afraid of trying new things?",
+                "Are young people more open to change?",
+                "Is it important for companies to try new ideas?"
+              ]
+            },
+            {
+              "theme": "Motivation",
+              "questions": [
+                "What motivates people to work hard?",
+                "Is boredom always a bad thing?",
+                "How can teachers keep students motivated?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Markets",
+              "questions": [
+                "Are there any markets near your home?",
+                "What can you buy at a local market?",
+                "Do you prefer markets or supermarkets?"
+              ]
+            },
+            {
+              "topic": "Rules",
+              "questions": [
+                "Did your school have many rules?",
+                "Do you usually follow rules?",
+                "Were your parents strict with you?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Rules",
+            "cue_card": "Describe a rule you disagreed with.",
+            "you_should_say": [
+              "what the rule was",
+              "where it applied",
+              "why it existed"
+            ],
+            "final_prompt": "and explain why you disagreed with it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "School rules",
+              "questions": [
+                "Should students be allowed to help make school rules?",
+                "Should students wear uniforms?",
+                "What happens if rules are too strict?"
+              ]
+            },
+            {
+              "theme": "Laws",
+              "questions": [
+                "Why do some people break the law?",
+                "Should punishments be harsher for serious crimes?",
+                "How can governments encourage people to follow laws?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Birds",
+              "questions": [
+                "Are there many birds where you live?",
+                "Do you like birds?",
+                "Have you ever kept a bird as a pet?"
+              ]
+            },
+            {
+              "topic": "Teamwork",
+              "questions": [
+                "Do you prefer working alone or in a team?",
+                "Did you do much group work at school?",
+                "What makes a good team member?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Team projects",
+            "cue_card": "Describe a team project you took part in.",
+            "you_should_say": [
+              "what the project was",
+              "who was in the team",
+              "what your role was"
+            ],
+            "final_prompt": "and explain whether the project was successful.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Teamwork at work",
+              "questions": [
+                "Why do employers value teamwork skills?",
+                "What problems can happen when people work in groups?",
+                "Are team sports good preparation for working life?"
+              ]
+            },
+            {
+              "theme": "Leadership",
+              "questions": [
+                "What qualities does a good leader need?",
+                "Are leaders born or made?",
+                "Should young people be given leadership roles?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Spending time alone",
+              "questions": [
+                "Do you enjoy spending time alone?",
+                "What do you do when you're alone?",
+                "Did you spend much time alone as a child?"
+              ]
+            },
+            {
+              "topic": "Hobbies",
+              "questions": [
+                "What hobbies do you have?",
+                "How did you start your main hobby?",
+                "Do you have more or less time for hobbies now?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Hobbies",
+            "cue_card": "Describe a hobby you would like to take up in the future.",
+            "you_should_say": [
+              "what the hobby is",
+              "how you would learn it",
+              "what equipment you would need"
+            ],
+            "final_prompt": "and explain why you would like to take it up.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Hobbies and lifestyle",
+              "questions": [
+                "Why do people need hobbies?",
+                "Are expensive hobbies better than cheap ones?",
+                "Can a hobby become a career?"
+              ]
+            },
+            {
+              "theme": "Work and free time",
+              "questions": [
+                "Do people in your country have enough free time?",
+                "Should the working week be shorter?",
+                "How do hobbies help with stress?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "ielts_book_number": 20,
+    "note": "Original IELTS-style sample questions for demo use; not taken from the Cambridge IELTS books.",
+    "data": [
+      {
+        "test_number": 1,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Recycling",
+              "questions": [
+                "Do you recycle at home?",
+                "Is recycling common in your country?",
+                "What else could people do to reduce waste?"
+              ]
+            },
+            {
+              "topic": "Views",
+              "questions": [
+                "Is there a nice view from your window?",
+                "Do you like taking pictures of beautiful scenery?",
+                "Where is the best view in your town?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Environmental problems",
+            "cue_card": "Describe an environmental problem in the area where you live.",
+            "you_should_say": [
+              "what the problem is",
+              "what causes it",
+              "how it affects people"
+            ],
+            "final_prompt": "and explain what could be done to solve it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "The environment",
+              "questions": [
+                "What are the biggest environmental problems today?",
+                "Should governments or individuals do more to protect the environment?",
+                "Are young people more concerned about the environment than older people?"
+              ]
+            },
+            {
+              "theme": "Responsibility",
+              "questions": [
+                "Should companies be fined for producing too much plastic?",
+                "Is it realistic for people to give up cars?",
+                "How can schools teach children about the environment?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 2,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Fruit",
+              "questions": [
+                "What's your favourite fruit?",
+                "Do you eat fruit every day?",
+                "Is fruit expensive where you live?"
+              ]
+            },
+            {
+              "topic": "Online learning",
+              "questions": [
+                "Have you ever taken an online course?",
+                "Do you prefer online or face-to-face classes?",
+                "What subjects are easy to learn online?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Courses",
+            "cue_card": "Describe an online course or lesson that was useful to you.",
+            "you_should_say": [
+              "what it was about",
+              "why you took it",
+              "how it was taught"
+            ],
+            "final_prompt": "and explain why it was useful.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Education and technology",
+              "questions": [
+                "Will online learning replace traditional schools?",
+                "What are the disadvantages of studying online?",
+                "Should all students have access to a computer at home?"
+              ]
+            },
+            {
+              "theme": "Lifelong learning",
+              "questions": [
+                "Why do adults go back to study?",
+                "Should employers pay for staff training?",
+                "Is it ever too late to learn something new?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 3,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Childhood",
+              "questions": [
+                "Where did you grow up?",
+                "What was your favourite toy as a child?",
+                "Did you enjoy primary school?"
+              ]
+            },
+            {
+              "topic": "Watches",
+              "questions": [
+                "Do you wear a watch?",
+                "Have you ever received a watch as a gift?",
+                "Why do some people still wear watches?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Childhood places",
+            "cue_card": "Describe a place you often went to as a child.",
+            "you_should_say": [
+              "where it was",
+              "who you went there with",
+              "what you did there"
+            ],
+            "final_prompt": "and explain why you liked going there.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Childhood today",
+              "questions": [
+                "Do children today have a better childhood than their parents did?",
+                "Should children have more free time to play?",
+                "How much homework should young children get?"
+              ]
+            },
+            {
+              "theme": "Social change",
+              "questions": [
+                "What are the biggest changes in your country in the last 20 years?",
+                "Are all changes in society positive?",
+                "Why do older people sometimes resist change?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "test_number": 4,
+        "questions": {
+          "part1": [
+            {
+              "topic": "Future plans",
+              "questions": [
+                "What are your plans for the next few years?",
+                "Do you prefer to make long-term or short-term plans?",
+                "Where do you see yourself in ten years?"
+              ]
+            },
+            {
+              "topic": "Making things by hand",
+              "questions": [
+                "Have you ever made something by hand?",
+                "Did you learn any crafts at school?",
+                "Do you prefer handmade gifts or bought gifts?"
+              ]
+            }
+          ],
+          "part2": {
+            "topic": "Goals",
+            "cue_card": "Describe a goal you worked hard to achieve.",
+            "you_should_say": [
+              "what the goal was",
+              "how long it took",
+              "what difficulties you faced"
+            ],
+            "final_prompt": "and explain how you felt when you achieved it.",
+            "preparation_time_seconds": 60,
+            "speaking_time_minutes": "1-2"
+          },
+          "part3": [
+            {
+              "theme": "Success",
+              "questions": [
+                "How do people define success in your country?",
+                "Is luck important for success?",
+                "Should schools focus more on success or on effort?"
+              ]
+            },
+            {
+              "theme": "Ambition",
+              "questions": [
+                "Is it good to be very ambitious?",
+                "Do parents put too much pressure on children to succeed?",
+                "Why do some people give up on their goals?"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

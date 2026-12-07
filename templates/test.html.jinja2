@@ -1,0 +1,38 @@
+{% extends "layout.html.jinja2" %}
+{% block title %}Book {{ book.ielts_book_number }} · Test {{ test.test_number }}{% endblock title %}
+{% block content %}
+    {% set q = test.questions %}
+    <p><a href="/books/{{ book.ielts_book_number }}">← Back to Book {{ book.ielts_book_number }}</a></p>
+    <h1>Book {{ book.ielts_book_number }} · Test {{ test.test_number }}</h1>
+    {% include "components/voice_session.html.jinja2" %}
+    <p class="muted">The voice examiner will run here. For now, these are the questions in this test.</p>
+     <details><summary>Show questions</summary>
+    <h2>Part 1 – Introduction and interview</h2>
+    {% for block in q.part1 %}
+        <h3>{{ block.topic }}</h3>
+        <ul>
+            {% for question in block.questions %}<li>{{ question }}</li>{% endfor %}
+        </ul>
+    {% endfor %}
+
+    <h2>Part 2 – Long turn</h2>
+    <p class="cue"><strong>{{ q.part2.cue_card }}</strong></p>
+    <p>You should say:</p>
+    <ul>
+        {% for point in q.part2.you_should_say %}<li>{{ point }}</li>{% endfor %}
+    </ul>
+    <p>{{ q.part2.final_prompt }}</p>
+    <p class="muted">
+        Preparation: {{ q.part2.preparation_time_seconds }} seconds ·
+        Speaking: {{ q.part2.speaking_time_minutes }} minutes
+    </p>
+
+    <h2>Part 3 – Discussion</h2>
+    {% for block in q.part3 %}
+        <h3>{{ block.theme }}</h3>
+        <ul>
+            {% for question in block.questions %}<li>{{ question }}</li>{% endfor %}
+        </ul>
+    {% endfor %}
+    </details>
+{% endblock content %}

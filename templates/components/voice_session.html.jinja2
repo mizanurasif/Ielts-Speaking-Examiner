@@ -1,0 +1,104 @@
+{# Voice test: connects the microphone to the examiner bot. Expects `book` and `test`. #}
+<section>
+    <p>Status: <strong id="status">not connected</strong></p>
+    <button type="button" class="btn primary" id="start-btn">Start speaking</button>
+    <button type="button" class="btn" id="end-btn" disabled>End test</button>
+    <div id="transcript"></div>
+    <div id="result"></div>
+    <audio id="bot-audio" autoplay></audio>
+</section>
+
+<script type="module">
+    import { PipecatClient } from "https://esm.sh/@pipecat-ai/client-js";
+    import { SmallWebRTCTransport } from "https://esm.sh/@pipecat-ai/small-webrtc-transport";
+
+    const statusEl = document.getElementById("status");
+    const startBtn = document.getElementById("start-btn");
+    const endBtn = document.getElementById("end-btn");
+    const transcript = document.getElementById("transcript");
+    const botAudio = document.getElementById("bot-audio");
+    let lastWho = null;
+    let lastP = null;
+
+    function addLine(who, text) {
+        if (who === lastWho) {            // same speaker still talking: add to their paragraph
+            lastP.append(" " + text);
+            return;
+        }
+        lastP = document.createElement("p");
+        lastP.innerHTML = `<strong>${who}:</strong> `;
+        lastP.append(text);               // plain text, never HTML
+        transcript.append(lastP);
+        lastWho = who;
+    }
+    async function waitForResult() {
+    if (!sessionId) return;
+    statusEl.textContent = "scoring…";
+    for (let i = 0; i < 40; i++) {                       // try for about 2 minutes
+        const res = await fetch(`/api/results/${sessionId}`);
+        if (res.ok) { showResult(await res.json()); statusEl.textContent = "done"; return; }
+        await new Promise((r) => setTimeout(r, 3000));    // wait 3 s and ask again
+    }
+    statusEl.textContent = "no result. Check the server log.";
+}
+
+function showResult(r) {
+    const box = document.getElementById("result");
+        box.innerHTML = "";
+        const add = (tag, text) => { const el = document.createElement(tag); el.textContent = text; box.append(el); };
+        if (r.error) return add("p", r.error);
+        add("h2", `Overall band: ${r.overall_band}`);
+        add("p", `Fluency & coherence: ${r.fluency_and_coherence.band}: ${r.fluency_and_coherence.comment}`);
+        add("p", `Lexical resource: ${r.lexical_resource.band}: ${r.lexical_resource.comment}`);
+        add("p", `Grammar: ${r.grammatical_range_and_accuracy.band}: ${r.grammatical_range_and_accuracy.comment}`);
+        add("h3", "Strengths");
+        r.strengths.forEach((s) => add("p", "• " + s));
+        add("h3", "To improve");
+        r.improvements.forEach((s) => add("p", "• " + s));
+    }
+
+    const client = new PipecatClient({
+        transport: new SmallWebRTCTransport(),
+        enableMic: true,
+        enableCam: false,
+        callbacks: {
+            onTransportStateChanged: (state) => (statusEl.textContent = state),
+            // Play the examiner's voice : audio track from a local bot was started and playable
+            onTrackStarted: (track, participant) => {
+                if (participant?.local || track.kind !== "audio") return;
+                botAudio.srcObject = new MediaStream([track]);
+            },
+            //Use onUserInput to show what the user said,
+            onUserInput: (data) => { if (data.final) addLine("You", data.text); },
+            //A best-effort stream of the bot’s output text, including both spoken and unspoken content
+            onBotOutput: (data) => { 
+                if (data.spoken_status && data.spoken_status !== "new") return;
+                addLine("Examiner", data.text)
+            },
+            //Local user disconnected from the transport, either intentionally by calling pcClient.disconnect() or due to an error.
+            onDisconnected: () => { startBtn.disabled = false; endBtn.disabled = true; waitForResult(); },
+            onError: (err) => console.error("Pipecat error:", err),
+        },
+    });
+    let sessionId = null;
+    startBtn.addEventListener("click", async () => {
+        startBtn.disabled = true;
+        sessionId = crypto.randomUUID();
+        try {
+            await client.connect({
+                webrtcRequestParams: {
+                    endpoint: "/api/offer",
+                    // This is how the bot knows which test to run
+                    requestData: { book: {{ book.ielts_book_number }}, test: {{ test.test_number }}, session_id: sessionId, },
+                },
+            });
+        } catch (error) {
+            console.error("Error connecting to the bot:", error);
+            startBtn.disabled = false;
+        }
+
+        endBtn.disabled = false;
+    });
+
+    endBtn.addEventListener("click", () => client.disconnect());
+</script>

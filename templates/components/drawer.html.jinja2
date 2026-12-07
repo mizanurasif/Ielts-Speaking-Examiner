@@ -1,0 +1,14 @@
+{# Left drawer: one link per book. The book being viewed is highlighted. #}
+<nav class="drawer">
+    <h2>Books</h2>
+    <ul>
+        {% for b in books %}
+            <li>
+                <a href="/books/{{ b.ielts_book_number }}"
+                   class="{{ 'active' if b.ielts_book_number == active_book }}">
+                    Book {{ b.ielts_book_number }}
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+</nav>
